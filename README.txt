@@ -24,3 +24,6 @@ ansible-galaxy collection install community.general
 # Ejecutar con privilegios elevados (-K)
 ansible-playbook playbooks/nfs_setup.yml -K
 ansible-playbook playbooks/hardening.yml -K
+
+
+test
